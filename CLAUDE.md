@@ -9,14 +9,21 @@ Trabajar siempre en español. Explicaciones breves y directas. Antes de ejecutar
 | Archivo | Función |
 |---|---|
 | `Cronograma_publicaciones.xlsx` | Fuente de datos. Una sola hoja "Publicaciones", en lista |
-| `Cronograma_publicaciones.html` | Herramienta: lee el Excel, dibuja el calendario mensual y exporta PNG |
+| `index.html` | Herramienta: lee el Excel, dibuja el calendario mensual y exporta PNG |
 | `Cronograma <Mes> <Año>.png` | Imagen exportada que va en la lámina |
 | `2026_12_14_Comunicaciones_RRCC.pptx` | Sección de comunicaciones del informe: separador, Noticias de Interés, cronograma diciembre, cronograma enero, GRACIAS |
+
+## Repositorio y web
+
+- GitHub: https://github.com/rovella-inmac/cronograma-publicaciones (público, cuenta rovella-inmac).
+- Web (GitHub Pages, rama `main`): https://rovella-inmac.github.io/cronograma-publicaciones/
+- `Comunicaciones.xlsx` (tiene nombres del personal social) y la carpeta `Prueba` no se suben: están en `.gitignore`.
+- Los cambios no se suben solos: subir solo cuando Diego lo pida.
 
 ## Flujo de trabajo
 
 1. Diego llena el Excel.
-2. Abre el HTML, pulsa **Cargar Excel** y elige el mes.
+2. Abre el HTML (`index.html` o la web), pulsa **Cargar Excel** y elige el mes.
 3. Pulsa **Exportar imagen** para obtener el PNG.
 4. En la lámina: clic derecho sobre el calendario › **Cambiar imagen**. La imagen conserva posición y tamaño.
 
@@ -33,7 +40,7 @@ Descartado: el vínculo OLE Excel → PowerPoint. Recortaba el rango, duplicaba 
 - Es un producto final: sin instrucciones, títulos ni textos de plantilla.
 - Si el Excel está abierto en el PC, Windows bloquea la escritura. Pedir a Diego que lo cierre antes de reemplazarlo, y no pisar cambios suyos (comparar fecha de modificación).
 
-## HTML (`Cronograma_publicaciones.html`)
+## HTML (`index.html`)
 
 Un solo archivo independiente: sin frameworks y sin comentarios en el código. Librerías por CDN (necesita internet): SheetJS `xlsx 0.18.5` y `html2canvas 1.4.1` desde cdnjs.
 
